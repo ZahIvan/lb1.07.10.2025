@@ -1,4 +1,4 @@
-﻿namespace lb1._07._10._2025
+namespace lb1._07._10._2025
 {
     partial class Form1
     {
@@ -28,94 +28,91 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.listAddProducts = new System.Windows.Forms.ListBox();
-            this.button1 = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
-            this.button3 = new System.Windows.Forms.Button();
-            this.textBox23 = new System.Windows.Forms.TextBox();
-            this.label1 = new System.Windows.Forms.Label();
-            this.comboBox1 = new System.Windows.Forms.ComboBox();
+            this.btnTuesday = new System.Windows.Forms.Button();
+            this.btnThursday = new System.Windows.Forms.Button();
+            this.btnSaturday = new System.Windows.Forms.Button();
+            this.txtWorkoutPlan = new System.Windows.Forms.TextBox();
+            this.lblTitle = new System.Windows.Forms.Label();
+            this.lblEquipment = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
-            // listAddProducts
+            // btnTuesday
             // 
-            this.listAddProducts.FormattingEnabled = true;
-            this.listAddProducts.ItemHeight = 16;
-            this.listAddProducts.Location = new System.Drawing.Point(305, 144);
-            this.listAddProducts.Name = "listAddProducts";
-            this.listAddProducts.Size = new System.Drawing.Size(164, 100);
-            this.listAddProducts.TabIndex = 0;
-            this.listAddProducts.SelectedIndexChanged += new System.EventHandler(this.listAddProducts_SelectedIndexChanged_1);
+            this.btnTuesday.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold);
+            this.btnTuesday.Location = new System.Drawing.Point(50, 80);
+            this.btnTuesday.Name = "btnTuesday";
+            this.btnTuesday.Size = new System.Drawing.Size(200, 50);
+            this.btnTuesday.TabIndex = 0;
+            this.btnTuesday.Text = "ВТОРНИК - НОГИ";
+            this.btnTuesday.UseVisualStyleBackColor = true;
+            this.btnTuesday.Click += new System.EventHandler(this.btnTuesday_Click);
             // 
-            // button1
+            // btnThursday
             // 
-            this.button1.Location = new System.Drawing.Point(305, 106);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(164, 32);
-            this.button1.TabIndex = 2;
-            this.button1.Text = "Добавить";
-            this.button1.UseVisualStyleBackColor = true;
-            this.button1.Click += new System.EventHandler(this.button1_Click_1);
+            this.btnThursday.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold);
+            this.btnThursday.Location = new System.Drawing.Point(50, 150);
+            this.btnThursday.Name = "btnThursday";
+            this.btnThursday.Size = new System.Drawing.Size(200, 50);
+            this.btnThursday.TabIndex = 1;
+            this.btnThursday.Text = "ЧЕТВЕРГ - СПИНА";
+            this.btnThursday.UseVisualStyleBackColor = true;
+            this.btnThursday.Click += new System.EventHandler(this.btnThursday_Click);
             // 
-            // button2
+            // btnSaturday
             // 
-            this.button2.Location = new System.Drawing.Point(475, 150);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(105, 41);
-            this.button2.TabIndex = 3;
-            this.button2.Text = "Очистить";
-            this.button2.UseVisualStyleBackColor = true;
-            this.button2.Click += new System.EventHandler(this.button2_Click_1);
+            this.btnSaturday.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold);
+            this.btnSaturday.Location = new System.Drawing.Point(50, 220);
+            this.btnSaturday.Name = "btnSaturday";
+            this.btnSaturday.Size = new System.Drawing.Size(200, 50);
+            this.btnSaturday.TabIndex = 2;
+            this.btnSaturday.Text = "СУББОТА - ГРУДЬ+РУКИ";
+            this.btnSaturday.UseVisualStyleBackColor = true;
+            this.btnSaturday.Click += new System.EventHandler(this.btnSaturday_Click);
             // 
-            // button3
+            // txtWorkoutPlan
             // 
-            this.button3.Location = new System.Drawing.Point(194, 144);
-            this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(105, 47);
-            this.button3.TabIndex = 4;
-            this.button3.Text = "Сумма";
-            this.button3.UseVisualStyleBackColor = true;
-            this.button3.Click += new System.EventHandler(this.button3_Click_1);
+            this.txtWorkoutPlan.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
+            this.txtWorkoutPlan.Location = new System.Drawing.Point(280, 80);
+            this.txtWorkoutPlan.Multiline = true;
+            this.txtWorkoutPlan.Name = "txtWorkoutPlan";
+            this.txtWorkoutPlan.ReadOnly = true;
+            this.txtWorkoutPlan.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
+            this.txtWorkoutPlan.Size = new System.Drawing.Size(500, 350);
+            this.txtWorkoutPlan.TabIndex = 3;
             // 
-            // textBox23
+            // lblTitle
             // 
-            this.textBox23.Location = new System.Drawing.Point(388, 263);
-            this.textBox23.Multiline = true;
-            this.textBox23.Name = "textBox23";
-            this.textBox23.Size = new System.Drawing.Size(81, 22);
-            this.textBox23.TabIndex = 5;
+            this.lblTitle.AutoSize = true;
+            this.lblTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.lblTitle.Location = new System.Drawing.Point(280, 20);
+            this.lblTitle.Name = "lblTitle";
+            this.lblTitle.Size = new System.Drawing.Size(280, 29);
+            this.lblTitle.TabIndex = 4;
+            this.lblTitle.Text = "ПЛАН ТРЕНИРОВОК";
             // 
-            // label1
+            // lblEquipment
             // 
-            this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(285, 266);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(88, 16);
-            this.label1.TabIndex = 6;
-            this.label1.Text = "Итог. сумма:";
-            // 
-            // comboBox1
-            // 
-            this.comboBox1.FormattingEnabled = true;
-            this.comboBox1.Location = new System.Drawing.Point(305, 76);
-            this.comboBox1.Name = "comboBox1";
-            this.comboBox1.Size = new System.Drawing.Size(164, 24);
-            this.comboBox1.TabIndex = 7;
+            this.lblEquipment.AutoSize = true;
+            this.lblEquipment.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F);
+            this.lblEquipment.Location = new System.Drawing.Point(50, 300);
+            this.lblEquipment.Name = "lblEquipment";
+            this.lblEquipment.Size = new System.Drawing.Size(200, 130);
+            this.lblEquipment.TabIndex = 5;
+            this.lblEquipment.Text = "ИНВЕНТАРЬ:\r\n• Гантели (до 20кг каждая)\r\n• Штанга (из гантелей)\r\n• Турник\r\n\r\nЦЕЛЬ:\r\n• Набор мышечной массы\r\n• ЗОЖ";
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Controls.Add(this.comboBox1);
-            this.Controls.Add(this.label1);
-            this.Controls.Add(this.textBox23);
-            this.Controls.Add(this.button3);
-            this.Controls.Add(this.button2);
-            this.Controls.Add(this.button1);
-            this.Controls.Add(this.listAddProducts);
+            this.ClientSize = new System.Drawing.Size(820, 480);
+            this.Controls.Add(this.lblEquipment);
+            this.Controls.Add(this.lblTitle);
+            this.Controls.Add(this.txtWorkoutPlan);
+            this.Controls.Add(this.btnSaturday);
+            this.Controls.Add(this.btnThursday);
+            this.Controls.Add(this.btnTuesday);
             this.Name = "Form1";
-            this.Text = "Form1";
+            this.Text = "Планировщик тренировок";
             this.Load += new System.EventHandler(this.Form1_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
@@ -124,13 +121,12 @@
 
         #endregion
 
-        private System.Windows.Forms.ListBox listAddProducts;
-        private System.Windows.Forms.Button button1;
-        private System.Windows.Forms.Button button2;
-        private System.Windows.Forms.Button button3;
-        private System.Windows.Forms.TextBox textBox23;
-        private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.ComboBox comboBox1;
+        private System.Windows.Forms.Button btnTuesday;
+        private System.Windows.Forms.Button btnThursday;
+        private System.Windows.Forms.Button btnSaturday;
+        private System.Windows.Forms.TextBox txtWorkoutPlan;
+        private System.Windows.Forms.Label lblTitle;
+        private System.Windows.Forms.Label lblEquipment;
     }
 }
 
