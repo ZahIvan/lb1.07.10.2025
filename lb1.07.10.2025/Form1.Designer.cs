@@ -1,4 +1,4 @@
-﻿namespace lb1._07._10._2025
+namespace lb1._07._10._2025
 {
     partial class Form1
     {
@@ -53,7 +53,7 @@
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(164, 32);
             this.button1.TabIndex = 2;
-            this.button1.Text = "Добавить";
+            this.button1.Text = "Информация о книге";
             this.button1.UseVisualStyleBackColor = true;
             this.button1.Click += new System.EventHandler(this.button1_Click_1);
             // 
@@ -63,7 +63,7 @@
             this.button2.Name = "button2";
             this.button2.Size = new System.Drawing.Size(105, 41);
             this.button2.TabIndex = 3;
-            this.button2.Text = "Очистить";
+            this.button2.Text = "Сбросить фильтр";
             this.button2.UseVisualStyleBackColor = true;
             this.button2.Click += new System.EventHandler(this.button2_Click_1);
             // 
@@ -73,7 +73,7 @@
             this.button3.Name = "button3";
             this.button3.Size = new System.Drawing.Size(105, 47);
             this.button3.TabIndex = 4;
-            this.button3.Text = "Сумма";
+            this.button3.Text = "Применить фильтр";
             this.button3.UseVisualStyleBackColor = true;
             this.button3.Click += new System.EventHandler(this.button3_Click_1);
             // 
@@ -92,7 +92,7 @@
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(88, 16);
             this.label1.TabIndex = 6;
-            this.label1.Text = "Итог. сумма:";
+            this.label1.Text = "Количество книг:";
             // 
             // comboBox1
             // 
@@ -101,6 +101,7 @@
             this.comboBox1.Name = "comboBox1";
             this.comboBox1.Size = new System.Drawing.Size(164, 24);
             this.comboBox1.TabIndex = 7;
+            this.comboBox1.SelectedIndexChanged += new System.EventHandler(this.comboBox1_SelectedIndexChanged);
             // 
             // Form1
             // 
@@ -115,7 +116,7 @@
             this.Controls.Add(this.button1);
             this.Controls.Add(this.listAddProducts);
             this.Name = "Form1";
-            this.Text = "Form1";
+            this.Text = "Рекомендации книг для начинающих читателей";
             this.Load += new System.EventHandler(this.Form1_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
